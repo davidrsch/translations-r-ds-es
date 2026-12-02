@@ -1,0 +1,18 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "[Título del libro en español]"
+  author: "[Autores originales]"
+  description: "[Descripción breve de esta edición traducida]"
+  site-url: "https://[usuario].github.io/[repositorio]/"
+  chapters:
+    - index.qmd
+    # Añade aquí los capítulos que realmente existen.
+
+lang: es
+
+format:
+  html:
+    toc: true

@@ -1,0 +1,26 @@
+# Contribuir
+
+Gracias por ayudar con la traducción de **[título del libro]**.
+
+## Antes de contribuir
+
+- Lee las condiciones de contribución y la licencia del proyecto original:
+  [enlace].
+- Revisa [`UPSTREAM.md`](UPSTREAM.md) y el glosario o guía editorial:
+  [enlaces].
+- Confirma con el equipo si el cambio afecta una decisión terminológica o el
+  alcance de la traducción.
+
+## Enviar cambios
+
+1. Abre un issue para describir cambios grandes o dudas editoriales.
+2. Envía un pull request pequeño que enlace al issue y explique qué capítulos
+   afecta.
+3. Compara el diff con la fuente original y ejecuta el build indicado en el
+   README.
+4. Añade el crédito acordado para traducción y revisión.
+
+## Términos específicos de este libro
+
+Adapta esta sección a la licencia, permisos y términos de contribución del
+upstream. No asumas que se pueden reutilizar los términos de otro libro.
