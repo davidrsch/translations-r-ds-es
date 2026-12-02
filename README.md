@@ -1,8 +1,6 @@
 # R y Ciencia de Datos en Español
 
-Proyecto colaborativo para hacer más accesibles en español los recursos de
-aprendizaje de R y ciencia de datos. Este repositorio sirve como catálogo y
-espacio de coordinación para asuntos que afectan a varias traducciones.
+Proyecto colaborativo para hacer más accesibles en español los recursos de aprendizaje de R y ciencia de datos. Este repositorio sirve como catálogo y espacio de coordinación para asuntos que afectan a varias traducciones.
 
 ## Libros traducidos
 
@@ -16,43 +14,24 @@ espacio de coordinación para asuntos que afectan a varias traducciones.
 | Paquetes de R (2.ª ed.) | [rpkgs-es](https://github.com/davidrsch/rpkgs-es) | [Leer](https://davidrsch.github.io/rpkgs-es/) | [hadley/r-pkgs](https://github.com/hadley/r-pkgs) |
 | ggplot2: Gráficos Elegantes para Análisis de Datos (3.ª ed.) | [ggplot2b-es](https://github.com/davidrsch/ggplot2b-es) | [Leer](https://davidrsch.github.io/ggplot2b-es/) | [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
 
-Los sitios publicados no implican que cada traducción esté sincronizada con la
-versión más reciente de su fuente. Consulta el repositorio de cada libro para
-conocer su alcance, cambios recientes y cómo ayudar.
+Los sitios publicados no implican que cada traducción esté sincronizada con la versión más reciente de su fuente. Consulta el repositorio de cada libro para conocer su alcance, cambios recientes y cómo ayudar.
 
 ## Coordinación
 
-- Usa el repositorio de cada libro para informar errores de traducción,
-  problemas de renderizado o cambios propios de ese libro.
-- Usa los [issues de este repositorio](https://github.com/davidrsch/translations-r-ds-es/issues)
-  para asuntos compartidos, como políticas de traducción, herramientas,
-  catálogo, automatización o propuestas de nuevas traducciones.
-- Para corregir el contenido original, consulta primero el repositorio fuente
-  correspondiente.
+- Usa el repositorio de cada libro para informar errores de traducción, problemas de renderizado o cambios propios de ese libro.
+- Usa los [issues de este repositorio](https://github.com/davidrsch/translations-r-ds-es/issues) para asuntos compartidos, como políticas de traducción, herramientas, catálogo, automatización o propuestas de nuevas traducciones.
+- Para corregir el contenido original, consulta primero el repositorio fuente correspondiente.
 
-El formulario de [coordinación entre traducciones](https://github.com/davidrsch/translations-r-ds-es/issues/new?template=cross-repository.yml)
-ayuda a identificar los repositorios afectados. Para proponer un libro nuevo,
-usa el formulario de [nueva traducción](https://github.com/davidrsch/translations-r-ds-es/issues/new?template=new-translation.yml).
+El formulario de [coordinación entre traducciones](https://github.com/davidrsch/translations-r-ds-es/issues/new?template=cross-repository.yml) ayuda a identificar los repositorios afectados. Para proponer un libro nuevo, usa el formulario de [nueva traducción](https://github.com/davidrsch/translations-r-ds-es/issues/new?template=new-translation.yml).
 
 ## Construcción y seguimiento
 
-Los siete repositorios de libros tienen workflows de GitHub Actions para
-construir y publicar el libro, además de verificar el lockfile de acciones.
-En cada repositorio, las solicitudes de extracción deben pasar el check `build`
-antes de integrarse en `main`.
+Los siete repositorios de libros tienen workflows de GitHub Actions para construir y publicar el libro, además de verificar el lockfile de acciones. En cada repositorio, las solicitudes de extracción deben pasar el check `build` antes de integrarse en `main`.
 
-Actualmente no hay un workflow activo que compare automáticamente las fuentes
-upstream ni que genere informes con IA. La propuesta anterior sigue en el
-[issue #3](https://github.com/davidrsch/translations-r-ds-es/issues/3); su
-estado debe actualizarse si se decide retomarla.
+Actualmente no hay un workflow activo que compare automáticamente las fuentes upstream ni que genere informes con IA. La propuesta anterior sigue en el [issue #3](https://github.com/davidrsch/translations-r-ds-es/issues/3); su estado debe actualizarse si se decide retomarla.
 
 ## Empezar o contribuir
 
-- Para crear una traducción nueva, sigue la
-  [lista de inicio](docs/new-translation-checklist.md) y revisa el
-  [starter kit](template/README.md).
-- Para contribuir a este catálogo o a la documentación del proyecto, consulta
-  [CONTRIBUTING.md](CONTRIBUTING.md) y el
-  [código de conducta](CODE_OF_CONDUCT.md).
-- La guía de [prácticas de traducción](docs/translation-guide.md) ofrece
-  recomendaciones comunes; cada libro puede tener requisitos propios.
+- Para crear una traducción nueva, sigue la [lista de inicio](docs/new-translation-checklist.md) y revisa el [starter kit](template/README.md).
+- Para contribuir a este catálogo o a la documentación del proyecto, consulta [CONTRIBUTING.md](CONTRIBUTING.md) y el [código de conducta](CODE_OF_CONDUCT.md).
+- La guía de [prácticas de traducción](docs/translation-guide.md) ofrece recomendaciones comunes; cada libro puede tener requisitos propios.
