@@ -1,0 +1,51 @@
+name: Proponer una traducción
+description: Proponer un libro nuevo para el catálogo de traducciones
+title: "[nueva traducción] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de crear un repositorio, revisemos si ya existe otro proyecto y
+        qué permisos y condiciones de uso establece la fuente.
+  - type: input
+    id: book
+    attributes:
+      label: Libro y edición
+      placeholder: Título, autores y edición
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Fuente original
+      description: URL del libro y del repositorio upstream, si existe.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Licencia y permisos
+      description: Indica qué encontraste sobre licencias, permisos de traducción y términos de contribución. Si no está claro, dilo.
+    validations:
+      required: true
+  - type: textarea
+    id: team
+    attributes:
+      label: Mantenimiento y revisión
+      description: Quién podría mantener, traducir o revisar el proyecto.
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Público, variedad del español y alcance
+      description: Describe a quién serviría la traducción y qué partes incluiría.
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: Proyectos relacionados
+      description: Enlaces a traducciones existentes, issues upstream o material relacionado.
+    validations:
+      required: false

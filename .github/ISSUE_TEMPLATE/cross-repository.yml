@@ -1,0 +1,52 @@
+name: Coordinación entre traducciones
+description: Un asunto que afecta a varios libros o a herramientas compartidas
+title: "[cross-repo] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Usa este formulario para coordinación entre repositorios. Para un error
+        de un solo libro, abre el issue en el repositorio de esa traducción.
+  - type: dropdown
+    id: affected-repositories
+    attributes:
+      label: Repositorios afectados
+      multiple: true
+      options:
+        - advr-es
+        - ggplot2b-es
+        - hggh4r-es
+        - hopr-es
+        - r4ds-es
+        - rpkgs-es
+        - tmwr-es
+        - Catálogo o starter kit
+        - Varios o aún no se sabe
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Tipo de asunto
+      options:
+        - Proceso o política de traducción
+        - Automatización o publicación compartida
+        - Catálogo o documentación central
+        - Propuesta de nueva traducción
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o propuesta
+      description: Describe el contexto y el resultado que buscas.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Enlaces relacionados
+      description: Incluye issues, pull requests, repositorios o páginas relevantes.
+    validations:
+      required: false

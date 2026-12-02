@@ -1,40 +1,58 @@
-# 🌍 R y Ciencia de Datos en Español
+# R y Ciencia de Datos en Español
 
-Proyecto colaborativo y de acceso libre para traducir los libros más importantes de R y Ciencia de Datos al español.
-Nació como un esfuerzo personal de aprendizaje y ha crecido hasta convertirse en una iniciativa comunitaria para hacer los mejores recursos de R accesibles a estudiantes, educadores y profesionales hispanohablantes.
+Proyecto colaborativo para hacer más accesibles en español los recursos de
+aprendizaje de R y ciencia de datos. Este repositorio sirve como catálogo y
+espacio de coordinación para asuntos que afectan a varias traducciones.
 
-## 📚 Traducciones
+## Libros traducidos
 
-| Libro                                                           | Autores                                                   | Traducción                                              | Fuente                                                                  |
-| --------------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------------------- |
-| **Programación Práctica con R**                                 | Garrett Grolemund                                         | [hopr-es](https://davidrsch.github.io/hopr-es/)         | [rstudio-education/hopr](https://github.com/rstudio-education/hopr)     |
-| **R para la Ciencia de Datos (2ª ed.)**                         | Hadley Wickham, Mine Çetinkaya-Rundel & Garrett Grolemund | [r4ds-es](https://davidrsch.github.io/r4ds-es/)         | [hadley/r4ds](https://github.com/hadley/r4ds)                           |
-| **Git y GitHub con R**                                          | Jenny Bryan & colaboradores                               | [hggh4r-es](https://davidrsch.github.io/hggh4r-es/)     | [jennybc/happy-git-with-r](https://github.com/jennybc/happy-git-with-r) |
-| **Modelado Ordenado con R**                                     | Max Kuhn & Julia Silge                                    | [tmwr-es](https://davidrsch.github.io/tmwr-es/)         | [tidymodels/TMwR](https://github.com/tidymodels/TMwR)                   |
-| **R Avanzado**                                                  | Hadley Wickham                                            | [advr-es](https://davidrsch.github.io/advr-es/)         | [hadley/adv-r](https://github.com/hadley/adv-r)                         |
-| **Paquetes de R**                                               | Hadley Wickham & Jenny Bryan                              | [rpkgs-es](https://davidrsch.github.io/rpkgs-es/)       | [hadley/r-pkgs](https://github.com/hadley/r-pkgs)                       |
-| **ggplot2: Gráficos Elegantes para Análisis de Datos (3ª ed.)** | Hadley Wickham, Danielle Navarro & Thomas Lin Pedersen    | [ggplot2b-es](https://davidrsch.github.io/ggplot2b-es/) | [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book)           |
+| Libro | Repositorio de traducción | Sitio en español | Fuente |
+| --- | --- | --- | --- |
+| Programación Práctica con R | [hopr-es](https://github.com/davidrsch/hopr-es) | [Leer](https://davidrsch.github.io/hopr-es/) | [rstudio-education/hopr](https://github.com/rstudio-education/hopr) |
+| R para la Ciencia de Datos (2.ª ed.) | [r4ds-es](https://github.com/davidrsch/r4ds-es) | [Leer](https://davidrsch.github.io/r4ds-es/) | [hadley/r4ds](https://github.com/hadley/r4ds) |
+| Git y GitHub con R | [hggh4r-es](https://github.com/davidrsch/hggh4r-es) | [Leer](https://davidrsch.github.io/hggh4r-es/) | [jennybc/happy-git-with-r](https://github.com/jennybc/happy-git-with-r) |
+| Modelado Ordenado con R | [tmwr-es](https://github.com/davidrsch/tmwr-es) | [Leer](https://davidrsch.github.io/tmwr-es/) | [tidymodels/TMwR](https://github.com/tidymodels/TMwR) |
+| R Avanzado | [advr-es](https://github.com/davidrsch/advr-es) | [Leer](https://davidrsch.github.io/advr-es/) | [hadley/adv-r](https://github.com/hadley/adv-r) |
+| Paquetes de R (2.ª ed.) | [rpkgs-es](https://github.com/davidrsch/rpkgs-es) | [Leer](https://davidrsch.github.io/rpkgs-es/) | [hadley/r-pkgs](https://github.com/hadley/r-pkgs) |
+| ggplot2: Gráficos Elegantes para Análisis de Datos (3.ª ed.) | [ggplot2b-es](https://github.com/davidrsch/ggplot2b-es) | [Leer](https://davidrsch.github.io/ggplot2b-es/) | [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
 
-## 🎯 Objetivos
+Los sitios publicados no implican que cada traducción esté sincronizada con la
+versión más reciente de su fuente. Consulta el repositorio de cada libro para
+conocer su alcance, cambios recientes y cómo ayudar.
 
-- Poner materiales de aprendizaje de R de alta calidad a disposición en español.
-- Promover las buenas prácticas en programación R e investigación reproducible.
-- Fomentar la colaboración y el intercambio de conocimiento en la comunidad global de R.
+## Coordinación
 
-## ⚙️ Automatización
+- Usa el repositorio de cada libro para informar errores de traducción,
+  problemas de renderizado o cambios propios de ese libro.
+- Usa los [issues de este repositorio](https://github.com/davidrsch/translations-r-ds-es/issues)
+  para asuntos compartidos, como políticas de traducción, herramientas,
+  catálogo, automatización o propuestas de nuevas traducciones.
+- Para corregir el contenido original, consulta primero el repositorio fuente
+  correspondiente.
 
-Cada repositorio de traducción incluye un flujo de trabajo de **revisión mensual automática** (GitHub Actions) que:
+El formulario de [coordinación entre traducciones](https://github.com/davidrsch/translations-r-ds-es/issues/new?template=cross-repository.yml)
+ayuda a identificar los repositorios afectados. Para proponer un libro nuevo,
+usa el formulario de [nueva traducción](https://github.com/davidrsch/translations-r-ds-es/issues/new?template=new-translation.yml).
 
-1. Se ejecuta el 1.º de cada mes.
-2. Obtiene la lista de archivos fuente del repositorio original upstream.
-3. Compara la estructura de capítulos con la traducción.
-4. Usa un **agente IA** (GitHub Models / `gpt-4o-mini`) para analizar diferencias y generar un resumen accionable en español.
-5. Abre automáticamente un **Pull Request** con el informe si se detectan cambios estructurales.
+## Construcción y seguimiento
 
-Los informes históricos se guardan en `.github/upstream-checks/` dentro de cada repo.
+Los siete repositorios de libros tienen workflows de GitHub Actions para
+construir y publicar el libro, además de verificar el lockfile de acciones.
+En cada repositorio, las solicitudes de extracción deben pasar el check `build`
+antes de integrarse en `main`.
 
-## 🤝 Contribuir
+Actualmente no hay un workflow activo que compare automáticamente las fuentes
+upstream ni que genere informes con IA. La propuesta anterior sigue en el
+[issue #3](https://github.com/davidrsch/translations-r-ds-es/issues/3); su
+estado debe actualizarse si se decide retomarla.
 
-¡Este es un proyecto abierto; las contribuciones son bienvenidas! Ayuda a traducir, revisar o mejorar los materiales para fortalecer el ecosistema de R en español.
+## Empezar o contribuir
 
-Consulta el archivo `CONTRIBUTING.md` del repositorio de traducción correspondiente para más detalles.
+- Para crear una traducción nueva, sigue la
+  [lista de inicio](docs/new-translation-checklist.md) y revisa el
+  [starter kit](template/README.md).
+- Para contribuir a este catálogo o a la documentación del proyecto, consulta
+  [CONTRIBUTING.md](CONTRIBUTING.md) y el
+  [código de conducta](CODE_OF_CONDUCT.md).
+- La guía de [prácticas de traducción](docs/translation-guide.md) ofrece
+  recomendaciones comunes; cada libro puede tener requisitos propios.
