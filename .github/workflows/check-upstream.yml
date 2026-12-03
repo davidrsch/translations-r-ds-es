@@ -1,0 +1,41 @@
+name: Check upstream book changes
+
+on:
+  schedule:
+    - cron: "0 9 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: upstream-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the hub
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+
+      - name: Check upstreams and report changes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/check_upstream.py
+
+      - name: Save updated checkpoints
+        run: |
+          if git diff --quiet -- .github/upstream-state.json; then
+            echo "No upstream checkpoints changed."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/upstream-state.json
+          git commit -m "chore: update upstream checkpoints"
+          git push

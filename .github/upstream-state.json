@@ -1,0 +1,9 @@
+{
+  "hadley/adv-r": "63ea8d94cdfbb13fd5dcee7d3d5e3b1e848dc7b3",
+  "hadley/ggplot2-book": "34b224a18d65048864ebfd1d8761cead473ab674",
+  "hadley/r-pkgs": "caafeea1b29e8cd65b9abc7fbfd9cf2f33a271f8",
+  "hadley/r4ds": "ae1e19538e1eb1143769906030c2f3d2a3ae37f9",
+  "jennybc/happy-git-with-r": "05b5f470cf6dcdd6fdec31489ee16c686c175e90",
+  "rstudio-education/hopr": "fbd5536401eb0b822ee3ab457f996c3c4846ec54",
+  "tidymodels/TMwR": "2060d48605740e58c9fa0658234c62a2edcbf818"
+}
