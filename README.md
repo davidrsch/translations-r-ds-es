@@ -28,7 +28,9 @@ El formulario de [coordinación entre traducciones](https://github.com/davidrsch
 
 Los siete repositorios de libros tienen workflows de GitHub Actions para construir y publicar el libro, además de verificar el lockfile de acciones. En cada repositorio, las solicitudes de extracción deben pasar el check `build` antes de integrarse en `main`.
 
-Actualmente no hay un workflow activo que compare automáticamente las fuentes upstream ni que genere informes con IA. La propuesta anterior sigue en el [issue #3](https://github.com/davidrsch/translations-r-ds-es/issues/3); su estado debe actualizarse si se decide retomarla.
+Este repositorio comprueba mensualmente los cambios en los archivos `.qmd` y `.Rmd` de las fuentes upstream. Si encuentra cambios, crea o actualiza un issue con los archivos afectados y enlaces para revisarlos. También se puede iniciar el workflow manualmente desde GitHub Actions. La comprobación no usa IA, no sincroniza forks ni modifica las traducciones; una persona decide si hace falta actualizar cada libro.
+
+La lista de fuentes y los puntos de control están en `.github/upstream-repositories.json` y `.github/upstream-state.json`, respectivamente.
 
 ## Empezar o contribuir
 

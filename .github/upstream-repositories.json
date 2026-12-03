@@ -1,0 +1,43 @@
+{
+  "source_extensions": [
+    ".qmd",
+    ".rmd"
+  ],
+  "sources": [
+    {
+      "translation": "advr-es",
+      "repository": "hadley/adv-r",
+      "branch": "master"
+    },
+    {
+      "translation": "tmwr-es",
+      "repository": "tidymodels/TMwR",
+      "branch": "main"
+    },
+    {
+      "translation": "rpkgs-es",
+      "repository": "hadley/r-pkgs",
+      "branch": "main"
+    },
+    {
+      "translation": "r4ds-es",
+      "repository": "hadley/r4ds",
+      "branch": "main"
+    },
+    {
+      "translation": "hopr-es",
+      "repository": "rstudio-education/hopr",
+      "branch": "master"
+    },
+    {
+      "translation": "hggh4r-es",
+      "repository": "jennybc/happy-git-with-r",
+      "branch": "main"
+    },
+    {
+      "translation": "ggplot2b-es",
+      "repository": "hadley/ggplot2-book",
+      "branch": "main"
+    }
+  ]
+}
